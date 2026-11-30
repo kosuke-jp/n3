@@ -699,7 +699,7 @@ function result(){S.pos=S.list.length;bar();const n=S.res.filter(Boolean).length
  <div class="row">${miss.length?'<button class="btn primary wide" id="rt">のびしろだけもう一度</button>':''}<button class="btn wide" id="cp">結果をコピー（先生に送る）</button><span class="msg" id="msg"></span><div id="cpb"></div><button class="btn wide" id="hm">トップへ</button></div>`;
  if(miss.length)$('rt').onclick=()=>start(S.gs,shuffle(miss));$('hm').onclick=home;
  const txt=`N3 語彙チャレンジ＋（${name}${S.retry?'・もう一度':''}）: ${n}/${tot}`+(miss.length?'\nのびしろ: '+miss.map(x=>G[x.g].id+'-'+(x.i+1)+' '+G[x.g].qs[x.i].o[0]).join(' / '):'');
- $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('msg').textContent='コピーしました。カカオトークに貼ってください。'}catch(e){$('cpb').innerHTML=`<textarea readonly>${esc(txt)}</textarea>`}};scrollTo(0,0)}
+ $('cp').onclick=async()=>{const m=$('msg');$('cpb').innerHTML=`<textarea readonly>${esc(txt)}</textarea>`;const a=$('cpb').querySelector('textarea');let ok=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(txt);ok=true}}catch(e){}if(!ok){try{a.removeAttribute('readonly');a.focus();a.select();a.setSelectionRange(0,txt.length);ok=document.execCommand('copy');a.setAttribute('readonly','')}catch(e){}}m.innerHTML=ok?'コピーしました。カカオトークに貼ってください。<br>복사했어요. 카카오톡에 붙여 넣어 주세요.':'下の文字を長押し →「すべて選択」→「コピー」してください。むずかしいときは、この画面のスクリーンショットを送ってください。<br>아래 글자를 길게 눌러 전체 선택 → 복사해 주세요. 어려우면 이 화면을 캡처해서 보내 주세요.'};scrollTo(0,0)}
 home();
 }
 </script>
