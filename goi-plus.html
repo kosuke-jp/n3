@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="N3 語彙チャレンジ＋（ちょい難）">
+<meta property="og:description" content="N3 상위 어휘 — 본시험 5형식 50문제 · 20분">
+<meta property="og:image" content="https://kosuke-jp.github.io/n3/og/index.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta name="description" content="N3 상위 어휘 — 본시험 5형식 50문제 · 20분">
+<title>N3 語彙チャレンジ＋（ちょい難）｜N3 試験直前 満点サプリ</title>
+<style>
+:root{
+  --ink:#1a1a1a; --accent:#3b82f6; --accent2:#2f6fd6; --bg2:#faf9f6; --bd:#e2e0d8; --bd2:#d0cec6;
+  --mut:#7a7a7a; --ok:#166534; --okbg:#f0fdf4; --okbd:#86efac;
+  --ng:#dc2626; --ngbg:#fef2f2; --ngbd:#fca5a5; --kr:#1e40af; --krbg:#eff6ff; --krbd:#bfdbfe;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font-family:"Hiragino Sans","Noto Sans CJK JP","Noto Sans CJK KR","Noto Sans JP","Malgun Gothic",sans-serif;color:var(--ink);background:#e9eaee;-webkit-text-size-adjust:100%}
+#app{max-width:560px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:#fff}
+#bar{position:sticky;top:0;z-index:5;height:50px;display:flex;align-items:center;gap:8px;padding:0 12px;border-bottom:1px solid var(--bd);background:var(--bg2)}
+#bar .home{flex:none;font-family:inherit;cursor:pointer;font-size:13px;font-weight:700;color:#555;text-decoration:none;border:1px solid var(--bd2);border-radius:8px;padding:5px 10px;background:#fff}
+#bar .brand{flex:1;font-weight:900;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar .brand .a{color:var(--accent)}
+#bar .cnt{font-size:13px;font-weight:800;color:#555;white-space:nowrap}
+#prog{height:5px;background:var(--bd)}#prog div{height:100%;background:var(--accent);width:0;transition:width .2s}
+main{flex:1;padding:18px 16px 24px}
+.btn{border:1px solid var(--bd2);background:#fff;color:#444;font-size:15px;font-weight:700;padding:12px 18px;border-radius:10px;cursor:pointer;font-family:inherit;min-height:46px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.wide{width:100%}
+h1{font-size:24px;font-weight:900;line-height:1.35;margin:6px 0 6px}h1 .a{color:var(--accent)}
+.sub{font-size:14px;color:#444;line-height:1.6;margin:0}
+.subk{font-size:13px;color:var(--kr);margin:4px 0 16px;line-height:1.5}
+.grp{display:flex;flex-direction:column;gap:10px}
+.g{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--bd);border-radius:12px;padding:12px 14px;background:#fff;cursor:pointer;font-family:inherit;color:inherit}
+.g:hover{border-color:var(--accent)}
+.g .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--krbg);color:var(--kr);font-weight:900;display:grid;place-items:center}
+.g b{display:block;font-size:16px}.g small{display:block;font-size:12.5px;color:var(--mut)}
+.g .best{margin-left:auto;font-size:13px;font-weight:800;color:var(--accent);white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:var(--accent2);background:var(--krbg);border-radius:999px;padding:2px 10px}
+.stem{font-size:19px;line-height:1.7;margin:12px 0 16px;font-weight:700}
+.stem .box{display:block;font-weight:500;font-size:16px;background:var(--bg2);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:10px;line-height:1.75}
+.stem u{text-decoration-thickness:2px;text-underline-offset:4px}
+.blank{display:inline-block;min-width:3em;border-bottom:2px solid var(--ink);text-align:center}
+.opts{display:flex;flex-direction:column;gap:8px}
+.o{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid var(--bd2);border-radius:12px;padding:12px 14px;background:#fff;font-size:17px;font-family:inherit;color:inherit;cursor:pointer;min-height:52px}
+.o .k{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:14px;font-weight:800}
+.o.ok{background:var(--okbg);border-color:var(--okbd);color:var(--ok)}
+.o.ng{background:var(--ngbg);border-color:var(--ngbd);color:var(--ng)}
+.fb{margin-top:14px;border-radius:12px;padding:12px 14px;background:var(--bg2);border:1px solid var(--bd)}
+.fb .v{font-weight:900;font-size:17px}.fb .v.ok{color:var(--ok)}.fb .v.ng{color:var(--ng)}
+.fb p{margin:6px 0 0;font-size:15px;line-height:1.65}
+.fb .kr{background:var(--krbg);border:1px solid var(--krbd);border-radius:8px;padding:6px 10px;color:var(--kr);font-size:14px}
+.next{margin-top:14px}
+.score{font-size:52px;font-weight:900;line-height:1}.score small{font-size:22px;color:var(--mut)}
+.miss{list-style:none;padding:0;margin:12px 0;display:flex;flex-direction:column;gap:6px}
+.miss li{font-size:14px;background:var(--bg2);border-radius:8px;padding:8px 10px}
+.miss b{color:var(--accent2)}
+.row{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.msg{font-size:13px;color:var(--ok);min-height:1.3em}
+textarea{width:100%;height:120px;font-size:13px;border:1px solid var(--bd2);border-radius:8px;padding:8px}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app">
+ <div id="bar"><a class="home" href="./">← サプリ</a><button class="home" id="dtop" type="button" hidden>ドリルTOP</button><span class="brand">語彙チャレンジ<span class="a">＋</span></span><span class="cnt" id="cnt"></span></div>
+ <div id="prog"><div id="pb"></div></div>
+ <main id="main"></main>
+</div>
+<script>
+{
+const G=[
+{
+"id": "1",
+"name": "漢字読み",
+"ko": "한자 읽기",
+"qs": [
+{
+"s": "「提出」の読み方は？",
+"o": [
+"ていしゅつ",
+"ていしゅっ",
+"だいしゅつ",
+"ていじゅつ"
+],
+"p": "提出＝ていしゅつ（書類やレポートを出す）。",
+"k": "提出 = 제출 → ていしゅつ"
+},
+{
+"s": "「険しい」の読み方は？",
+"o": [
+"けわしい",
+"きびしい",
+"はげしい",
+"けしい"
+],
+"p": "険しい＝けわしい（山道が急で危ない）。厳しい＝きびしい、激しい＝はげしい。",
+"k": "険しい = 험하다"
+},
+{
+"s": "「省略」の読み方は？",
+"o": [
+"しょうりゃく",
+"せいりゃく",
+"しょうらく",
+"しょりゃく"
+],
+"p": "省＝しょう（省略・省エネ）。「せい」と読むのは反省。",
+"k": "省略 = 생략 → しょうりゃく"
+},
+{
+"s": "「湿気」の読み方は？",
+"o": [
+"しっけ",
+"しつき",
+"しめりき",
+"しゅうき"
+],
+"p": "湿気＝しっけ（空気の中の水分）。",
+"k": "湿気 = 습기 → しっけ"
+},
+{
+"s": "「催す」の読み方は？",
+"o": [
+"もよおす",
+"うながす",
+"ささげる",
+"もようす"
+],
+"p": "催す＝もよおす（会を開く）。催し物＝もよおしもの。",
+"k": "催す = 개최하다"
+},
+{
+"s": "「著しい」の読み方は？",
+"o": [
+"いちじるしい",
+"いちしるしい",
+"ちょしい",
+"あらわしい"
+],
+"p": "著しい＝いちじるしい（変化がとても目立つ）。",
+"k": "著しい = 현저하다"
+},
+{
+"s": "「貿易」の読み方は？",
+"o": [
+"ぼうえき",
+"ぼえき",
+"ほうえき",
+"ぼうい"
+],
+"p": "貿易＝ぼうえき（のばす「う」に注意）。",
+"k": "貿易 = 무역 → ぼうえき"
+},
+{
+"s": "「平等」の読み方は？",
+"o": [
+"びょうどう",
+"へいどう",
+"へいとう",
+"びょうとう"
+],
+"p": "平等＝びょうどう。韓国語の「평등」につられて「へい」と読まないように。",
+"k": "平等 = 평등 → びょうどう"
+},
+{
+"s": "「価格」の読み方は？",
+"o": [
+"かかく",
+"かがく",
+"かかぐ",
+"かきゃく"
+],
+"p": "価格＝かかく（どちらも濁らない）。かがく＝科学・化学。",
+"k": "価格 = 가격 → かかく"
+},
+{
+"s": "「範囲」の読み方は？",
+"o": [
+"はんい",
+"ばんい",
+"はんいん",
+"はんかこ"
+],
+"p": "範囲＝はんい（テストの範囲）。",
+"k": "範囲 = 범위 → はんい"
+}
+]
+},
+{
+"id": "2",
+"name": "表記",
+"ko": "한자 쓰기",
+"qs": [
+{
+"s": "高速道路で「じゅうたい」に巻き込まれた。",
+"o": [
+"渋滞",
+"重滞",
+"渋帯",
+"従滞"
+],
+"p": "渋滞＝じゅうたい（車が進まない）。",
+"k": "渋滞 = 정체（교통）"
+},
+{
+"s": "「かんきょう」を守るために、ゴミを減らそう。",
+"o": [
+"環境",
+"還境",
+"環鏡",
+"間境"
+],
+"p": "環境＝かんきょう。境＝さかい（土へん）。",
+"k": "環境 = 환경"
+},
+{
+"s": "最近、若い人が本を読まない「けいこう」がある。",
+"o": [
+"傾向",
+"傾後",
+"頃向",
+"係向"
+],
+"p": "傾向＝けいこう（そうなりやすいこと）。",
+"k": "傾向 = 경향"
+},
+{
+"s": "二つの店の値段を「くらべる」。",
+"o": [
+"比べる",
+"並べる",
+"批べる",
+"皆べる"
+],
+"p": "比べる＝くらべる（比較の「比」）。並べる＝ならべる。",
+"k": "比べる = 비교하다"
+},
+{
+"s": "子どもに水を「あたえる」。",
+"o": [
+"与える",
+"写える",
+"予える",
+"互える"
+],
+"p": "与える＝あたえる。",
+"k": "与える = 주다"
+},
+{
+"s": "この「ちいき」では、雪がたくさん降る。",
+"o": [
+"地域",
+"地或",
+"池域",
+"知域"
+],
+"p": "地域＝ちいき（土へんの「域」）。",
+"k": "地域 = 지역"
+},
+{
+"s": "部屋の温度を一定に「たもつ」。",
+"o": [
+"保つ",
+"持つ",
+"留つ",
+"守つ"
+],
+"p": "保つ＝たもつ（同じ状態を続ける）。持つ＝もつ。",
+"k": "保つ = 유지하다"
+},
+{
+"s": "日本は自動車を外国に「ゆしゅつ」している。",
+"o": [
+"輸出",
+"輪出",
+"諭出",
+"論出"
+],
+"p": "輸＝車へん（物を運ぶ：輸出・輸入）。輪＝わ（車輪・指輪）、諭＝さとす（言べん）、論＝ろん（言べん）。",
+"k": "輸出 = 수출"
+},
+{
+"s": "テストの「せいせき」が上がって、うれしかった。",
+"o": [
+"成績",
+"成積",
+"成責",
+"成債"
+],
+"p": "績＝糸へん（成績・実績）。積＝のぎへん（面積・積もる）、責＝責任、債＝借金（債務）。",
+"k": "成績 = 성적"
+},
+{
+"s": "病院で目の「けんさ」を受けた。",
+"o": [
+"検査",
+"険査",
+"験査",
+"剣査"
+],
+"p": "検＝木へん（検査・点検）。険＝こざとへん（険しい・危険）、験＝馬へん（試験・経験）、剣＝けん（刀）。",
+"k": "検査 = 검사"
+}
+]
+},
+{
+"id": "3",
+"name": "文脈規定",
+"ko": "문맥에 맞는 말",
+"qs": [
+{
+"s": "雨の日は電車が（　）していて、座れなかった。",
+"o": [
+"混雑",
+"渋滞",
+"満員",
+"集中"
+],
+"p": "人が多くて混む＝混雑。渋滞は車・道路。満員は「満員で」。",
+"k": "混雑 = 혼잡"
+},
+{
+"s": "新しい仕事に（　）していて、毎日楽しく働いている。",
+"o": [
+"満足",
+"安心",
+"感心",
+"熱心"
+],
+"p": "今の状態に不満がない＝満足。",
+"k": "満足 = 만족"
+},
+{
+"s": "テストの前なのに、弟は（　）テレビを見ている。",
+"o": [
+"のんびり",
+"しっかり",
+"すっかり",
+"はっきり"
+],
+"p": "急がず気楽に＝のんびり。",
+"k": "のんびり = 느긋하게, 한가롭게"
+},
+{
+"s": "道に迷ったが、地図アプリのおかげで（　）目的地に着いた。",
+"o": [
+"無事に",
+"確かに",
+"急に",
+"正直に"
+],
+"p": "問題なく＝無事に。",
+"k": "無事に = 무사히"
+},
+{
+"s": "この薬は、飲んでから30分ほどで（　）が出る。",
+"o": [
+"効果",
+"結果",
+"成果",
+"効率"
+],
+"p": "薬が効く＝効果が出る。",
+"k": "効果が出る = 효과가 나타나다"
+},
+{
+"s": "会議の時間が（　）されたので、今日は早く帰れる。",
+"o": [
+"短縮",
+"縮小",
+"減少",
+"省略"
+],
+"p": "時間を短くする＝短縮。縮小は大きさ、減少は数。",
+"k": "短縮 = 단축"
+},
+{
+"s": "足をけがしたので、マラソン大会に出るのを（　）。",
+"o": [
+"あきらめた",
+"なまけた",
+"うしなった",
+"のがした"
+],
+"p": "したかったことをやめる＝あきらめる。",
+"k": "あきらめる = 포기하다"
+},
+{
+"s": "長い間会っていなかったので、彼の名前を（　）忘れてしまった。",
+"o": [
+"すっかり",
+"しっかり",
+"はっきり",
+"ゆっくり"
+],
+"p": "すっかり＝全部、完全に（すっかり忘れる・すっかり元気になる）。しっかり＝確実に、はっきり＝よくわかる。",
+"k": "すっかり = 완전히, 깡그리"
+},
+{
+"s": "今日の（　）気温は35度だった。",
+"o": [
+"最高",
+"最良",
+"最大",
+"最上"
+],
+"p": "一日でいちばん高い気温＝最高気温。最良＝いちばんよい（方法・選択など）。",
+"k": "最高気温 = 최고 기온"
+},
+{
+"s": "部長の話は長いが、（　）をまとめると「来月から忙しくなる」ということだ。",
+"o": [
+"要点",
+"欠点",
+"重点",
+"原点"
+],
+"p": "大事なところ＝要点。",
+"k": "要点 = 요점"
+}
+]
+},
+{
+"id": "4",
+"name": "言い換え類義",
+"ko": "비슷한 의미",
+"qs": [
+{
+"s": "彼の説明は<u>あいまいだった</u>。",
+"o": [
+"はっきりしなかった",
+"長かった",
+"まちがっていた",
+"わかりやすかった"
+],
+"p": "あいまい＝はっきりしない。",
+"k": "あいまい = 애매하다"
+},
+{
+"s": "<u>至急</u>連絡してください。",
+"o": [
+"すぐに",
+"必ず",
+"あとで",
+"ていねいに"
+],
+"p": "至急＝とても急いで、すぐに。",
+"k": "至急 = 급히, 즉시"
+},
+{
+"s": "この仕事は<u>手間がかかる</u>。",
+"o": [
+"時間や労力がかかる",
+"お金がかかる",
+"人がたくさん必要だ",
+"危険だ"
+],
+"p": "手間＝そのためにかかる時間や労力。",
+"k": "手間가 들다 = 품이 들다"
+},
+{
+"s": "彼の態度には<u>うんざりした</u>。",
+"o": [
+"いやになった",
+"びっくりした",
+"安心した",
+"感動した"
+],
+"p": "うんざり＝何度も続いていやになる。",
+"k": "うんざり = 질리다, 넌더리 나다"
+},
+{
+"s": "準備は<u>おおむね</u>終わった。",
+"o": [
+"だいたい",
+"すべて",
+"少しだけ",
+"すでに"
+],
+"p": "おおむね＝だいたい。",
+"k": "おおむね = 대체로"
+},
+{
+"s": "そのうわさは<u>たちまち</u>町中に広まった。",
+"o": [
+"すぐに",
+"ゆっくり",
+"やっと",
+"こっそり"
+],
+"p": "たちまち＝あっという間に。",
+"k": "たちまち = 금세"
+},
+{
+"s": "計画を<u>見直す</u>ことにした。",
+"o": [
+"もう一度考える",
+"やめる",
+"始める",
+"発表する"
+],
+"p": "見直す＝もう一度よく調べて考える。",
+"k": "見直す = 재검토하다"
+},
+{
+"s": "一日中歩いて、<u>くたくただ</u>。",
+"o": [
+"とても疲れた",
+"おなかがすいた",
+"気分がいい",
+"眠れない"
+],
+"p": "くたくた＝体の力がなくなるほど疲れている。",
+"k": "くたくた = 녹초가 되다"
+},
+{
+"s": "楽しみにしていたコンサートが中止になって、<u>がっかりした</u>。",
+"o": [
+"残念で元気がなくなった",
+"とても腹が立った",
+"ほっと安心した",
+"急にびっくりした"
+],
+"p": "がっかり＝期待していたことがだめになって、残念で元気がなくなる。",
+"k": "がっかり = 실망하다"
+},
+{
+"s": "彼は<u>無口な</u>人だ。",
+"o": [
+"あまり話さない",
+"よく笑う",
+"親切な",
+"まじめな"
+],
+"p": "無口＝口数が少ない。",
+"k": "無口 = 과묵하다"
+}
+]
+},
+{
+"id": "5",
+"name": "用法",
+"ko": "단어의 쓰임",
+"qs": [
+{
+"s": "「さっぱり」の使い方として最もよいものは？",
+"o": [
+"長かった髪を切って、さっぱりした。",
+"この料理はさっぱり辛くて、食べられない。",
+"急に雨がさっぱり降り出した。",
+"彼はさっぱり時間どおりに来る。"
+],
+"p": "さっぱり＝すっきりして気持ちがいい（「さっぱりわからない」＝全然）。",
+"k": "さっぱり = 개운하다 / 전혀"
+},
+{
+"s": "「混乱」の使い方として最もよいものは？",
+"o": [
+"急に予定が変わったので、頭が混乱してしまった。",
+"部屋が混乱しているので、片づけた。",
+"コーヒーにミルクを混乱して飲んだ。",
+"朝の電車は混乱していて、座れなかった。"
+],
+"p": "混乱＝ごちゃごちゃして整理できない状態。部屋＝散らかる、ミルク＝混ぜる、電車＝混雑。",
+"k": "混乱 = 혼란"
+},
+{
+"s": "「さっそく」の使い方として最もよいものは？",
+"o": [
+"新しいパソコンが届いたので、さっそく使ってみた。",
+"しばらくすると、さっそく雨がやんだ。",
+"毎朝さっそく起きて、ジョギングをしている。",
+"電車はさっそく出発していて、乗れなかった。"
+],
+"p": "さっそく＝何かがあってすぐに（自分の意志で）する。",
+"k": "さっそく = 바로, 즉시"
+},
+{
+"s": "「かなう」の使い方として最もよいものは？",
+"o": [
+"子どものころからの夢がかなって、パイロットになった。",
+"この服はサイズがかなわないので、返品した。",
+"約束の時間にかなうように、急いで家を出た。",
+"入学試験にかなって、うれしかった。"
+],
+"p": "夢・願いがかなう。サイズ＝合う、時間＝間に合う、試験＝合格する。",
+"k": "夢がかなう = 꿈이 이루어지다"
+},
+{
+"s": "「たまる」の使い方として最もよいものは？",
+"o": [
+"忙しくて、洗濯物がたまってしまった。",
+"財布にお金をたまって、旅行に行った。",
+"先生の話をたまって聞いた。",
+"夜になると、気温がたまって寒くなる。"
+],
+"p": "たまる＝少しずつ増えて多くなる（自動詞）。お金を「ためる」（他動詞）。",
+"k": "たまる = 쌓이다 / ためる = 모으다"
+},
+{
+"s": "「発揮」の使い方として最もよいものは？",
+"o": [
+"練習の成果を、試合で十分に発揮できた。",
+"新しい商品を来月発揮する予定だ。",
+"地震が発揮して、ビルが揺れた。",
+"彼の意見を発揮して、計画を変えた。"
+],
+"p": "発揮＝持っている力を表に出す。商品＝発売、地震＝発生。",
+"k": "発揮 = 발휘"
+},
+{
+"s": "「ぎりぎり」の使い方として最もよいものは？",
+"o": [
+"走ったので、ぎりぎり電車に間に合った。",
+"朝からぎりぎり雨が降っている。",
+"部屋の中がぎりぎりきれいになった。",
+"彼とはぎりぎり会っていない。"
+],
+"p": "ぎりぎり＝限界のところで、やっと。",
+"k": "ぎりぎり = 아슬아슬하게"
+},
+{
+"s": "「最良」の使い方として最もよいものは？",
+"o": [
+"問題を解決するために、最良の方法を考えた。",
+"今日の最良気温は30度だった。",
+"友達に会えて、最良にうれしかった。",
+"このビルは町で最良に高い。"
+],
+"p": "最良＝いちばんよい（方法・選択・結果など）。気温は「最高気温」、気持ちは「最高にうれしい」。",
+"k": "最良 = 최선, 가장 좋은"
+},
+{
+"s": "「はっきり」の使い方として最もよいものは？",
+"o": [
+"メガネをかけたら、遠くの字がはっきり見えた。",
+"宿題がはっきり終わったので、遊びに行った。",
+"もう遅いので、はっきり家に帰ろう。",
+"このスープは、はっきり熱い。"
+],
+"p": "はっきり＝よくわかる、明らか（はっきり見える・はっきり言う）。宿題が全部終わる＝すっかり終わる。",
+"k": "はっきり = 똑똑히, 분명히"
+},
+{
+"s": "「しっかり」の使い方として最もよいものは？",
+"o": [
+"出かける前に、ドアのかぎをしっかりかけた。",
+"急に雨がしっかり降り出した。",
+"電車はしっかり出発してしまった。",
+"彼はしっかり遅刻してくる。"
+],
+"p": "しっかり＝確実に、きちんと（かぎをしっかりかける・しっかり勉強する）。",
+"k": "しっかり = 단단히, 확실히"
+}
+]
+}
+];
+const KEY='n3-goi-plus-v1';
+let best={};try{best=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(best))}catch(e){}};
+const $=id=>document.getElementById(id),main=$('main');
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+$('dtop').onclick=()=>home();
+const total=G.reduce((n,g)=>n+g.qs.length,0);
+let S=null;
+function bar(){$('dtop').hidden=!S;if(!S){$('cnt').textContent='';$('pb').style.width='0';return}$('cnt').textContent=`${Math.min(S.pos+1,S.list.length)} / ${S.list.length}`;$('pb').style.width=(S.pos/S.list.length*100)+'%'}
+function home(){S=null;bar();
+ main.innerHTML=`<span class="tag">12/6 本試験まで</span><h1>N3 語彙チャレンジ<span class="a">＋</span><br>（ちょい難）</h1>
+ <p class="sub">本試験と同じ5つの形で、N3の中でも少し難しいことばを練習します。全${total}問・20分。</p>
+ <p class="subk">본시험과 같은 5가지 형식으로 N3 중에서도 조금 어려운 단어를 연습해요. 전 ${total}문제 · 20분</p>
+ <div class="grp">${G.map((g,i)=>`<button class="g" data-g="${i}"><span class="n">${g.id}</span><span><b>${g.name}</b><small>${g.ko}・${g.qs.length}問</small></span><span class="best">${best[g.id]!=null?best[g.id]+'/'+g.qs.length:''}</span></button>`).join('')}</div>
+ <div class="row"><button class="btn primary wide" id="all">ぜんぶ通して解く（${total}問）</button></div>`;
+ main.querySelectorAll('.g').forEach(b=>b.onclick=()=>start([+b.dataset.g]));$('all').onclick=()=>start(G.map((_,i)=>i));scrollTo(0,0)}
+function start(gs,list){S={gs,list:list||gs.flatMap(g=>G[g].qs.map((_,i)=>({g,i}))),pos:0,res:[],retry:!!list};ask()}
+function ask(){bar();const {g,i}=S.list[S.pos],q=G[g].qs[i];S.order=shuffle([0,1,2,3]);S.done=false;
+ main.innerHTML=`<span class="tag">${G[g].id}. ${G[g].name}${S.retry?'・もう一度':''}</span>
+ <p class="stem">${q.box?`<span class="box">${esc(q.box)}</span>`:''}${esc(q.s).replace(/&lt;u>/g,'<u>').replace(/&lt;\/u>/g,'</u>').replace('（　）','<span class="blank">（　）</span>')}</p>
+ <div class="opts">${S.order.map((o,k)=>`<button class="o" data-o="${o}"><span class="k">${k+1}</span><span>${esc(q.o[o])}</span></button>`).join('')}</div><div id="fb"></div>`;
+ main.querySelectorAll('.o').forEach(b=>b.onclick=()=>pick(+b.dataset.o));scrollTo(0,0)}
+function pick(o){if(S.done)return;S.done=true;const {g,i}=S.list[S.pos],q=G[g].qs[i],ok=o===0;S.res.push(ok);
+ main.querySelectorAll('.o').forEach(b=>{const v=+b.dataset.o;b.disabled=true;if(v===0)b.classList.add('ok');else if(v===o)b.classList.add('ng')});
+ const last=S.pos===S.list.length-1;
+ $('fb').innerHTML=`<div class="fb"><span class="v ${ok?'ok':'ng'}">${ok?'正解！ 정답!':'おしい！ 아쉬워요!'}</span><p>${esc(q.p)}</p><p class="kr">${esc(q.k)}</p></div><button class="btn primary wide next" id="nx">${last?'結果を見る':'次へ'} →</button>`;
+ $('nx').onclick=()=>{S.pos++;S.pos<S.list.length?ask():result()};$('nx').scrollIntoView({block:'nearest',behavior:'smooth'})}
+function result(){S.pos=S.list.length;bar();const n=S.res.filter(Boolean).length,tot=S.list.length;
+ if(!S.retry){S.gs.forEach(gi=>{let c=0;S.list.forEach((x,k)=>{if(x.g===gi&&S.res[k])c++});best[G[gi].id]=c});save()}
+ const miss=S.list.filter((_,k)=>!S.res[k]);
+ const name=S.gs.length===1?`${G[S.gs[0]].id}. ${G[S.gs[0]].name}`:'ぜんぶ';
+ main.innerHTML=`<span class="tag">${esc(name)}${S.retry?'・もう一度':''}</span><p class="score" style="margin-top:12px">${n}<small> / ${tot}</small></p>
+ <p class="sub">${miss.length?'のびしろの問題 · 다시 볼 문제':'全問正解！ 만점이에요!'}</p>
+ <ul class="miss">${miss.map(x=>{const q=G[x.g].qs[x.i];return `<li>${G[x.g].id}. ${esc(((q.box?q.box+' ':'')+q.s).replace(/<\/?u>/g,'')).slice(0,34)}… → <b>${esc(q.o[0])}</b></li>`}).join('')}</ul>
+ <div class="row">${miss.length?'<button class="btn primary wide" id="rt">のびしろだけもう一度</button>':''}<button class="btn wide" id="cp">結果をコピー（先生に送る）</button><span class="msg" id="msg"></span><div id="cpb"></div><button class="btn wide" id="hm">トップへ</button></div>`;
+ if(miss.length)$('rt').onclick=()=>start(S.gs,shuffle(miss));$('hm').onclick=home;
+ const txt=`N3 語彙チャレンジ＋（${name}${S.retry?'・もう一度':''}）: ${n}/${tot}`+(miss.length?'\nのびしろ: '+miss.map(x=>G[x.g].id+'-'+(x.i+1)+' '+G[x.g].qs[x.i].o[0]).join(' / '):'');
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('msg').textContent='コピーしました。カカオトークに貼ってください。'}catch(e){$('cpb').innerHTML=`<textarea readonly>${esc(txt)}</textarea>`}};scrollTo(0,0)}
+home();
+}
+</script>
+</body>
+</html>
